@@ -1,1 +1,0 @@
-#Alcanze de la Aequitectura
