@@ -1,29 +1,34 @@
-# Bienvenidos
+# **Bienvenidos**
 
-### Bienvenidos al Wiki de Pruebas-Chris.
 
-Bienvenido a la Wiki de Chris Estas páginas están destinadas principalmente a realizar las pruebas necesarias para luego implementarlas en el repositorio original de un proyecto. Además de conocer mas a fondo todas las funcionalidades y herramientas que nos ofrece Git Hub.
-Consulte la barra lateral (a la derecha) para obtener detalles sobre la gestión de proyectos, la contribución al código y la documentación.
+## Oaxaqueando da la Bienvenida a su Wiki :wave: 
 
+Bienvenido a la Wiki de Oaxaqueando Estas páginas están destinadas principalmente para dar una documentación general acerca de nuestro proyecto escolar para que las personas externas nos conozcan. 
+
+Si está buscando más información sobre el uso de nuestra Aplicación, consulte la barra lateral (a la derecha) para obtener detalles sobre la gestión de proyectos, la contribución al código y la documentación.
 
 ![Oaxaqueando](https://user-images.githubusercontent.com/62117067/100479481-fe614980-30b3-11eb-9b72-2d79d3b12eec.png)
 
 ___
 *Links*
 
-[Servidor de Nuestra App](https://dashboard.heroku.com/apps/oaxacaqueando/deploy/github "Servidor Para desplegar")
+[Servidor de Alojamiento](https://dashboard.heroku.com/apps/oaxacaqueando/deploy/github "Servidor Para desplegar")
 
-[Link de la App Desplegada](https://oaxacaqueando.herokuapp.com/ "Aplicación Desplegada")
+[App Desplegada](https://oaxacaqueando.herokuapp.com/ "Aplicación Desplegada")
 
-[Link de nuestro Tablero Kanbans en GitHub](https://github.com/Christopherg2/Oaxaqueando "Tablero Kanbans")
-
-## Documentación
-1. DRS
-2. DRA
+[Tablero Kanbans en GitHub](https://github.com/Christopherg2/Oaxaqueando "Tablero Kanbans")
 
 ___
-Contactos 
+### Integrantes del equipo
 
+ | **Nombre** | **Rol** | 
+  |------------|-----|
+  |@NataliaSantiago| Lider del Proyecto :+1:
+  |@ObedG      |Pogramador y Analista :computer: :question:
+  |@Litzy-12 | Diseñadora :dizzy:
+  |@Christoherg2| Tester ::mag:
+___
 
+> **La calidad de un producto es lo que el consumidor final percibirá, un producto de mala calidad será mucho menos vendible.** ~*Steve Jobs* 
 
 			 -
